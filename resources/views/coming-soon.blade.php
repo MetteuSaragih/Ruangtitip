@@ -13,6 +13,13 @@
     <meta property="og:type" content="website">
 @endsection
 
+@section('style')
+    <style>
+        .top { display: none; }
+        main { padding-top: 40px; }
+    </style>
+@endsection
+
 @section('heading')
     RuangTitip <em>segera hadir</em>
 @endsection
