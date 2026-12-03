@@ -123,4 +123,19 @@ return [
         'store' => env('APP_MAINTENANCE_STORE', 'database'),
     ],
 
+    /*
+    |--------------------------------------------------------------------------
+    | Halaman Coming Soon
+    |--------------------------------------------------------------------------
+    |
+    | COMING_SOON=true  : semua pengunjung melihat halaman "Segera hadir".
+    | COMING_SOON_KEY   : kunci rahasia untuk tim. Buka situs dengan
+    |                     ?akses=KUNCI sekali, lalu browser itu bisa melihat
+    |                     situs asli selama 30 hari.
+    |
+    */
+
+    'coming_soon' => (bool) env('COMING_SOON', false),
+    'coming_soon_key' => env('COMING_SOON_KEY'),
+
 ];
