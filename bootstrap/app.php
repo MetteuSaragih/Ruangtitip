@@ -14,6 +14,7 @@ return Application::configure(basePath: dirname(__DIR__))
         $middleware->prepend(\App\Http\Middleware\SecurityHeaders::class);
         $middleware->appendToGroup('web', \App\Http\Middleware\EnsureUserIsActive::class);
         $middleware->appendToGroup('web', \App\Http\Middleware\TrackVisit::class);
+        $middleware->appendToGroup('web', \App\Http\Middleware\ComingSoon::class);
         $middleware->alias([
             'admin' => \App\Http\Middleware\IsAdmin::class,
             'profile.complete' => \App\Http\Middleware\EnsureProfileComplete::class,
